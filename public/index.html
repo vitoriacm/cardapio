@@ -85,7 +85,9 @@
         const menu = document.getElementById("menu");
 
         try {
-          const res = await fetch("http://localhost:3001/api/pratos");
+          const res = await fetch(
+            "https://cardapio-kgt6.onrender.com/api/pratos"
+          );
 
           if (!res.ok) {
             throw new Error("Erro ao buscar dados");
